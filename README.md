@@ -1,16 +1,126 @@
-# React + Vite
+# 📝 Memora – Memory Card Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Memora is a simple and interactive memory card game built using **React**. The goal is to flip cards, find matching pairs, and complete the game in the fewest moves possible.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* 🎴 Flip cards to reveal hidden emojis
+* 🧠 Match pairs to score points
+* 🔢 Move counter to track performance
+* 🏆 Score tracking system
+* 🔄 Restart game anytime
+* ✨ Smooth animations and modern UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **React (Vite)**
+* **JavaScript (ES6+)**
+* **CSS3 (Custom styling + animations)**
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+│── components/
+│   ├── Card.jsx
+│   ├── GameHeader.jsx
+│
+│── App.jsx
+│── main.jsx
+│── index.css
+```
+
+---
+
+## ⚙️ How It Works
+
+1. The game initializes by shuffling pairs of emoji cards.
+2. Each card has:
+
+   * `id`
+   * `value`
+   * `isFlipped`
+   * `isMatched`
+3. On clicking a card:
+
+   * It flips and reveals the emoji
+   * Two flipped cards are compared
+4. If they match:
+
+   * They stay visible
+   * Score increases
+5. If they don’t match:
+
+   * They flip back after a short delay
+6. Moves are counted for every attempt
+
+---
+
+## ▶️ Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/memora.git
+cd memora
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Run the project
+
+```bash
+npm run dev
+```
+
+---
+
+## 🎮 Controls
+
+* Click on any card to flip it
+* Match two cards to score
+* Use **Restart Game** button to reset
+
+---
+
+## 📌 Future Improvements
+
+* ⏱ Add timer functionality
+* 🏆 Win screen / completion message
+* 🎚 Difficulty levels (grid size)
+* 💾 Leaderboard system
+* 🔊 Sound effects
+
+---
+
+## 🤝 Contributing
+
+Feel free to fork this project and improve it. Pull requests are welcome.
+
+---
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+Built by **Tridip Pramanick**
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
